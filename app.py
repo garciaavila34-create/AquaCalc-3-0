@@ -89,13 +89,7 @@ def cabecera(titulo: str, subtitulo: str):
 
 
 def pie_tecnico():
-    st.markdown(
-        '<div class="footnote">🧪 <b>Alcance técnico:</b> los resultados se calculan a partir de '
-        'concentraciones proporcionadas por el usuario. AquaCalc no mide contaminantes, '
-        'no valida mediciones y no determina cumplimiento normativo. '
-        'Se supone que el caudal de entrada y salida es el mismo.</div>',
-        unsafe_allow_html=True,
-    )
+    pass
 
 
 def tabla_resultados(registros: list[dict]) -> pd.DataFrame:
